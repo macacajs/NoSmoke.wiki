@@ -111,7 +111,7 @@ Hooks.prototype.afterActionPerformed = function(action, crawler) {
 };
 ```
 
-Read the following chapters to know [how to setup](setup.md) , [experimenting on different platforms](configuration-templates.md) and [further customise](writing-your-hooks.md) your own desired crawling behaviour.
+Read the following chapters to know [how to setup](setup) , [experimenting on different platforms](configuration-templates) and [further customise](writing-your-hooks) your own desired crawling behaviour.
 
 ### License
 
