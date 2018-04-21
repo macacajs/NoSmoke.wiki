@@ -1,4 +1,3 @@
-# NoSmoke Cookbook
 
 NoSmoke is a cross platform UI crawler which scans view trees then generate and execute UI test cases.  Used for smoke testing under continuous integration. Following [WDA](https://www.w3.org/TR/webdriver/) protocol and utilizes
 
