@@ -1,6 +1,6 @@
 # Try different platforms {#setup-guide}
 
-If you simply want to verify how NoSmoke works, there is a fast way to do it. Copy the following sections of code and save it as a .yml file.  run your code with the instruction given [previously](/0. Setup.md) .  You will see how the NoSmoke app-crawler performs on [Macaca Demos ](https://github.com/macaca-sample)
+If you simply want to verify how NoSmoke works, there is a fast way to do it. Copy the following sections of code and save it as a .yml file.  run your code with the instruction given [previously](https://github.com/macacajs/NoSmoke/wiki/setup.md) .  You will see how the NoSmoke app-crawler performs on [Macaca Demos ](https://github.com/macaca-sample)
 
 ### **Configuration For iOS**
 
@@ -106,6 +106,3 @@ platform: 'pc-web'
     - 'input'
 ...
 ```
-
-
-

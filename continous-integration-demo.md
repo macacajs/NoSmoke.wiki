@@ -1,8 +1,8 @@
 # CI Demo {#setup-guide}
 
-Based on previous information we have provided,  we have talked about how to [install](/deploy-on-server.md), customize nosmoke testing via [hooks](/2. hook-templates.md) and [configuration](/3. configuration-parameters.md) files and nosmoke [command line tools](/0. Setup.md). Here is the last step in the series of documents, where you can see how a living CI instance of NoSmoke is scripted.
+Based on previous information we have provided,  we have talked about how to [install](https://github.com/macacajs/NoSmoke/wiki/deploy-on-server.md), customize nosmoke testing via [hooks](https://github.com/macacajs/NoSmoke/wiki/hook-templates.md) and [configuration](https://github.com/macacajs/NoSmoke/wiki/configuration-parameters.md) files and nosmoke [command line tools](https://github.com/macacajs/NoSmoke/wiki/setup.md). Here is the last step in the series of documents, where you can see how a living CI instance of NoSmoke is scripted.
 
-#### 1.Example: 
+#### 1.Example:
 
 ```bash
 source ~/.zshrc
@@ -30,5 +30,4 @@ nosmoke -s -c /Users/jenkins/chenghuai/hkwalletnosmoke/HK-Wallet-Config/crawler.
 
 After this is executed, the report file will be generated at the dir where the script has been executed.
 
-![](/assets/generated_output.png)
-
+![](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/generated_output.png)

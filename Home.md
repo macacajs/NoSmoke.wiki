@@ -26,7 +26,7 @@ In order to design a multiplatform UI automation tool, the overall architcture i
 
 * The **NoSmoke **layer, it contains a node client which posting various crawling and analysis commands to **Macaca-Server **layer. The crawling algorithm in this module utilizes the node client to fetch window sources and convert it to a DFS tree model, then eventually send out a UI action to the target app via **macaca-server **and **proxy**.
 
-![](/assets/macaca-architecture.png)
+![](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/macaca-architecture.png)
 
 ## 3.  List of features
 
@@ -34,7 +34,9 @@ In order to design a multiplatform UI automation tool, the overall architcture i
 
 NoSmoke supports UI crawling and testing for **iOS**, **Android** and **PC Web**, [macaca-reporter](https://github.com/macacajs/macaca-reporter) is used to gather and present the crawling process. During the execution of nosmoke, the crawling history will be recorded and stored in a report which you can view later. \(View Tree is sourced from [d3-tree](https://github.com/xudafeng/d3-tree), a [d3.js](https://d3js.org/) based visualization library\)
 
-![](/assets/report-navigation-panel.png)![](/assets/tree.png)![](/assets/suite-case-trigger.png)
+![](/assets/report-navigation-panel.png)
+![](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/tree.png)
+![](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/suite-case-trigger.png)
 
 ### b. Configurable
 
@@ -109,7 +111,7 @@ Hooks.prototype.afterActionPerformed = function(action, crawler) {
 };
 ```
 
-Read the following chapters to know [how to setup](/setup.md) , [experimenting on different platforms](/configuration-templates.md) and [further customise](/writing-your-hooks.md) your own desired crawling behaviour.
+Read the following chapters to know [how to setup](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/setup.md) , [experimenting on different platforms](https://github.com/configuration-templates.md/configuration-templates.md) and [further customise](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/writing-your-hooks.md) your own desired crawling behaviour.
 
 ### License
 
