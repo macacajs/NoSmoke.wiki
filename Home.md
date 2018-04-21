@@ -111,12 +111,8 @@ Hooks.prototype.afterActionPerformed = function(action, crawler) {
 };
 ```
 
-Read the following chapters to know [how to setup](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/setup.md) , [experimenting on different platforms](https://github.com/configuration-templates.md/configuration-templates.md) and [further customise](https://raw.githubusercontent.com/wiki/macacajs/NoSmoke/assets/writing-your-hooks.md) your own desired crawling behaviour.
+Read the following chapters to know [how to setup](https://github.com/macacajs/NoSmoke/wiki/setup.md) , [experimenting on different platforms](https://github.com/macacajs/NoSmoke/wiki/configuration-templates.md) and [further customise](https://github.com/macacajs/NoSmoke/wiki/writing-your-hooks.md) your own desired crawling behaviour.
 
 ### License
 
 The MIT License \(MIT\)
-
-
-
-Welcome to the NoSmoke wiki!
