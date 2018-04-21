@@ -2,7 +2,7 @@
 
 ### 1. **Why do we need it:**
 
-Even though the configuration file's [parameter](https://github.com/macacajs/NoSmoke/wiki/configuration-parameters.md)  provides comprehensive ways of customizing the crawling behavior for your target app, there may be some tricky scenes that you need a more direct control on the crawling process. For example:
+Even though the configuration file's [parameter](configuration-parameters)  provides comprehensive ways of customizing the crawling behavior for your target app, there may be some tricky scenes that you need a more direct control on the crawling process. For example:
 
 * case 1: if your app contains a login page and after the first time you login you have to slide down until end of an agreement and tick a check box and then click the confirm button before you can enter the home panel of your app.  You may have to write a complicated list of specific actions in your configuration parameter to perform these series of behavior.
 
@@ -16,7 +16,7 @@ Hooks provides a direct way for user to take full control of the crawling proces
 
 ### 3. Hook APIs
 
-This sections gives you an overview about hook methods and their input output params. The next chapter will give you example on [how to write your own hooks](https://github.com/macacajs/NoSmoke/wiki/writing-your-hooks.md)
+This sections gives you an overview about hook methods and their input output params. The next chapter will give you example on [how to write your own hooks](writing-your-hooks)
 
 #### 3.1 checkDigest
 

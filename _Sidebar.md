@@ -1,5 +1,5 @@
-* [Introduction](Home.md)
-* [Setup](setup.md)
+* [Introduction](Home)
+* [Setup](setup)
 * [Try on different platforms](configuration-templates)
 * [Configuration parameters](configuration-parameters)
 * [Understand hooks](hook-templates)

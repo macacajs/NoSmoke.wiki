@@ -1,6 +1,6 @@
 # CI Demo {#setup-guide}
 
-Based on previous information we have provided,  we have talked about how to [install](https://github.com/macacajs/NoSmoke/wiki/deploy-on-server.md), customize nosmoke testing via [hooks](https://github.com/macacajs/NoSmoke/wiki/hook-templates.md) and [configuration](https://github.com/macacajs/NoSmoke/wiki/configuration-parameters.md) files and nosmoke [command line tools](https://github.com/macacajs/NoSmoke/wiki/setup.md). Here is the last step in the series of documents, where you can see how a living CI instance of NoSmoke is scripted.
+Based on previous information we have provided,  we have talked about how to [install](deploy-on-server), customize nosmoke testing via [hooks](hook-templates) and [configuration](configuration-parameters) files and nosmoke [command line tools](setup). Here is the last step in the series of documents, where you can see how a living CI instance of NoSmoke is scripted.
 
 #### 1.Example:
 

@@ -8,7 +8,7 @@ The installation on the above platform is simple and straight forward, please en
 Xcode 9.0 +
 Android 2.0 +
 Java 8
-Swift 3.0+ 
+Swift 3.0+
 NPM 5.6+
 Node 8.0+
 ```
@@ -36,7 +36,7 @@ npm i nosmoke -g
 
 ### 2. Deploy on Linux OS
 
-On linux OS, there is existing docker image you can use, refer to:[ https://github.com/macacajs/macaca-android-docker](https://github.com/macacajs/macaca-android-docker) for how to use it. 
+On linux OS, there is existing docker image you can use, refer to:[ https://github.com/macacajs/macaca-android-docker](https://github.com/macacajs/macaca-android-docker) for how to use it.
 
 **Note: **for running Android simulators on Linux OS, KVM acceleration is needed.  Not all CPU architecture supports it, please try the following command to see whether your server has a KVM compatible CPU:
 
@@ -53,10 +53,3 @@ KVM acceleration can NOT be used
 ```
 
 You may want to read this information to know[ how to turn on the KVM in your machine's BIOS](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/5/html/virtualization/sect-virtualization-troubleshooting-enabling_intel_vt_and_amd_v_virtualization_hardware_extensions_in_bios)
-
-
-
-
-
-
-

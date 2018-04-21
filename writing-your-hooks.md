@@ -159,6 +159,3 @@ function postPerform(func , milliseconds) {
   });
 }
 ```
-
-
-
