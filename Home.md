@@ -9,11 +9,11 @@ With it you can:
 * [x] **Automated UI test** with simple configuration
 * [x] **More accurate than monkey test** with view tree crawling
 * [x] **Multiple platforms** iOS, Android and Web !! :\]
-* [x] **Testing result visualisation** via [Macaca-Reporter](https://github.com/macacajs/macaca-reporter)
+* [x] **Testing result visualisation** via [Maraca-Reporter](https://github.com/macacajs/macaca-reporter)
 
 ## 2. How it works?
 
-In order to design a multi-platform UI automation tool, the overall architcture is devided into 3 different layers.
+In order to design a multi-platform UI automation tool, the overall architecture is divided into 3 different layers.
 
 * The **Proxy** layer, which are tester drivers wrapping local platform testing tool like UIAutomator, XCUITest. They establishes sockets which recieve and executes requests in format of [web driver](https://www.w3.org/TR/webdriver/) protocol.
 * The **Macaca-Server** layer, which are node server created on PC. It provides a set of cli-command based on which users can install the testing app and init the proxy on a specific device. Further it routes http request to proxies in various platforms.
@@ -47,12 +47,12 @@ And the corresponding configuration for crawling the app:
 ```ruby
 crawlingConfig:
   platform: 'ios'   // platforms to run: android, ios, pc-web
-  packages:         // scope of android packages where NoSmoke is allowed to crawl, execeeding which the process will terminate
-  testingPeriod:    // maximun testing period for a crawling task, after which the task will terminate
-  testingDepth :    // maximum testing depth of the UI window tree, exeeding which 'Back' navigation will be triggered
+  packages:         // scope of android packages where NoSmoke is allowed to crawl, exceeding which the process will terminate
+  testingPeriod:    // maximum testing period for a crawling task, after which the task will terminate
+  testingDepth :    // maximum testing depth of the UI window tree, exceeding which 'Back' navigation will be triggered
   newCommandTimeout:// time interval takes to examine current window source after a crawling UI action has been performed
   launchTimeout:    // time interval to wait after app has been launched.
-  maxActionPerPage: // max UI actions filtered and performed perpage, this will provide greate memory optimization and prevent an Page for staying too long   
+  maxActionPerPage: // max UI actions filtered and performed perpage, this will provide great memory optimisation and prevent an Page for staying too long   
   targetElements:   // array of hight priority UI element to perform
   asserts:          // provide for regex assert test cases for windows
   exclusivePattern: // specify the pattern hence you can let those element which contain the regex pattern be excluded from exection

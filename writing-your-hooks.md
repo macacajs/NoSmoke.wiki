@@ -1,5 +1,3 @@
-# Writing your hooks {#setup-guide}
-
 Take the following code snippet as examples of how to create your own piece of hooks:
 
 ### 1. Sort action list**:**

@@ -1,5 +1,3 @@
-# Setup {#setup-guide}
-
 ### 1. Requirements:
 
 * iOS simulator 11.0 and xcode 9.0 and above.
@@ -16,7 +14,7 @@ npm i macaca-cli -g
 npm i macaca-electron -g
 ```
 
-##### 
+#####
 
 ##### **Step 2.** Setup NoSmoke - You can choose several ways to run it :\]
 
@@ -92,4 +90,3 @@ When the npm program starts to execute and browser will automatically open the r
 If there is an error:
 
 Please kindly [drop an issue](https://github.com/macacajs/NoSmoke/issues)
-

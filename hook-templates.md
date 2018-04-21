@@ -1,5 +1,3 @@
-# Oh - Hooks {#setup-guide}
-
 ### 1. **Why do we need it:**
 
 Even though the configuration file's [parameter](configuration-parameters)  provides comprehensive ways of customizing the crawling behavior for your target app, there may be some tricky scenes that you need a more direct control on the crawling process. For example:

@@ -1,5 +1,3 @@
-# Configuration Parameters {#setup-guide}
-
 During the [introduction](https://github.com/macacajs/NoSmoke/wiki/Home.md) section, we have went through the list of configuration items available in the crawler.config.yml file:
 
 ```py

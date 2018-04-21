@@ -1,5 +1,3 @@
-# Deploy on Server {#setup-guide}
-
 ### 1. Deploy on Mac & Windows
 
 The installation on the above platform is simple and straight forward, please ensure you had installed the following IDEs and Languages in your system:
