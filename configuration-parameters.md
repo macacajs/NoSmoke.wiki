@@ -5,19 +5,19 @@ During the [introduction](https://github.com/macacajs/NoSmoke/wiki/Home.md) sect
 ```py
 crawlingConfig:
   platform: 'ios'   // platforms to run: android, ios, pc-web
-  testingPeriod:    // maximun testing period for a crawling task, after which the task will terminate
-  testingDepth :    // maximum testing depth of the UI window tree, exeeding which 'Back' navigation will be triggered
+  testingPeriod:    // maximum testing period for a crawling task, after which the task will terminate
+  testingDepth :    // maximum testing depth of the UI window tree, exceeding which 'Back' navigation will be triggered
   newCommandTimeout:// time interval takes to examine current window source after a crawling UI action has been performed
   launchTimeout:    // time interval to wait after app has been launched.
-  maxActionPerPage: // max UI actions filtered and performed perpage, this will provide greate memory optimization and prevent an Page for staying too long   
+  maxActionPerPage: // max UI actions filtered and performed per-page, this will provide great memory optimisation and prevent an Page for staying too long   
   targetElements:   // array of hight priority UI element to perform
   asserts:          // provide for regex assert test cases for windows
-  exclusivePattern: // specify the pattern hence you can let those element which contain the regex pattern be excluded from exection
+  exclusivePattern: // specify the pattern hence you can let those element which contain the regex pattern be excluded from execution
   clickTypes:       // specify the types of UI element which can handle click events
   editTypes:        // specify the types of UI element which can handle edit events
   horizontalScrollTypes: // specify the types of UI element which can handle horizontal scroll
   tabBarTypes:      // specify the types of UI element may act as a control widget in master-detail pattern
-  exclusiveTypes:   // specify the types of UI element in which all the sub-views will be exclueded from scanning and crawl
+  exclusiveTypes:   // specify the types of UI element in which all the sub-views will be excluded from scanning and crawl
 ```
 
 Here we will dive into detail and explain on the meaning and example for each of the configuration items.
@@ -26,7 +26,7 @@ Here we will dive into detail and explain on the meaning and example for each of
 
 `platform:`
 
-Specifies which platform the crawler is crawling on,  different platform has different driver layer data models provided in [Macaca](https://github.com/macacajs) infrastructure libraries.  In Macaca-NoSmoke app crawler,  the program will based on the chosen platform to erase out the difference between each platforms and conduct crawling based on a unified data model.
+Specifies which platform the crawler is crawling on,  different platform has different driver layer data models provided in [Macaca](https://github.com/macacajs) infrastructure libraries.  In Mcacaca-Nosmoke app crawler,  the program will based on the chosen platform to erase out the difference between each platforms and conduct crawling based on a unified data model.
 
 `values:`**  **
 
@@ -122,7 +122,7 @@ targetElements:
 
 `asserts:`
 
-Assertion is a must have function in order to let NoSmoke fulfill its duty as a CI smoking test utility. In the development plan we are planning to support multiple types of assertion.  \(using text as regex check and scan and recognize the existence of an image under view\)
+Assertion is a must have function in order to let NoSmoke fulfil its duty as a CI smoking test utility. In the development plan we are planning to support multiple types of assertion.  \(using text as regex check and scan and recognise the existence of an image under view\)
 
 `example:`
 
@@ -140,7 +140,7 @@ asserts:
 
 `clickTypes:`
 
-Help the crawler to recognize which element can be click. The click types depends on each of the platform's UI framework.
+Help the crawler to recognise which element can be click. The click types depends on each of the platform's UI framework.
 
 `example:`
 
@@ -170,7 +170,7 @@ editTypes:
 
 `tabBarTypes:`
 
-TabBar is a special case the crawler meet. The reason is that in a master-detail view pattern \(tabView for example\), the window contains actually two layers of node, the first one is the tab bar and the second layer is all its tabviews.  If you don't specify the tabBarType and help the crawler to recognize the view pattern, the crawler tab is sorted as a normal action and there is no guarantee that each of the tab's action can be fully performed.
+TabBar is a special case the crawler meet. The reason is that in a master-detail view pattern \(tabView for example\), the window contains actually two layers of node, the first one is the tab bar and the second layer is all its tabviews.  If you don't specify the tabBarType and help the crawler to recognise the view pattern, the crawler tab is sorted as a normal action and there is no guarantee that each of the tab's action can be fully performed.
 
 `example:`
 

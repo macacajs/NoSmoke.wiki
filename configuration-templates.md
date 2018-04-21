@@ -6,7 +6,7 @@ If you simply want to verify how NoSmoke works, there is a fast way to do it. Co
 
 ```
 ---
-# 1. Initialization option
+# 1. Initialisation option
 desiredCapabilities:
   platformName: 'iOS'
   deviceName: 'iPhone 6 Plus'
@@ -48,7 +48,7 @@ crawlingConfig:
 
 ```
 ---
-# 1. Initialization option
+# 1. Initialisation option
 desiredCapabilities:
   platformName: 'android'
   isWaitActivity: true
@@ -92,7 +92,7 @@ crawlingConfig:
 
 ```
 ---
-# 1. Initialization option
+# 1. Initialisation option
 desiredCapabilities:
   platformName: 'Desktop'
   browserName: 'Electron'
