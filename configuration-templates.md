@@ -8,6 +8,7 @@ If you simply want to verify how NoSmoke works, there is a fast way to do it. Co
 desiredCapabilities:
   platformName: 'iOS'
   deviceName: 'iPhone 6 Plus'
+  autoAcceptAlerts: true
   app: 'https://npmcdn.com/ios-app-bootstrap@latest/build/ios-app-bootstrap.zip'
 
 # 2. Crawling option
